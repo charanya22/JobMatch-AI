@@ -1,0 +1,6 @@
+streamlit
+sentence-transformers
+pdfplumber
+requests
+google-generativeai
+numpy
